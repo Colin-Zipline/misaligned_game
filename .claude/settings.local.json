@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(\"/c/Users/colin/AppData/Roaming/uv/python/cpython-3.12.11-windows-x86_64-none/python.exe\" -c:*)",
+      "Bash(\"/c/Users/colin/AppData/Roaming/uv/python/cpython-3.12.11-windows-x86_64-none/python.exe\" -c \"import PyPDF2; r = PyPDF2.PdfReader\\(''c:/Users/colin/Desktop/New Game/Misaligned-The-2026-State-of-Retail-Communication-and-Execution-Report.pdf''\\); [print\\(p.extract_text\\(\\)\\) for p in r.pages]\")",
+      "Bash(\"/c/Users/colin/AppData/Roaming/uv/python/cpython-3.12.11-windows-x86_64-none/python.exe\" -c \"import fitz; doc = fitz.open\\(''c:/Users/colin/Desktop/New Game/Misaligned-The-2026-State-of-Retail-Communication-and-Execution-Report.pdf''\\); [print\\(page.get_text\\(\\)\\) for page in doc]\")",
+      "Bash(\"/c/Users/colin/AppData/Roaming/uv/python/cpython-3.12.11-windows-x86_64-none/python.exe\" -m pip install pdfplumber)",
+      "Bash(\"/c/Users/colin/Documents/ComfyUI/.venv/Scripts/python.exe\" -m pip list)",
+      "Bash(\"/c/Users/colin/AppData/Local/Temp/pdf_extract_venv/Scripts/python.exe\" -c \":*)",
+      "Bash(node --version:*)",
+      "Bash(npm --version:*)",
+      "Bash(tweego:*)",
+      "Bash(python3.exe:*)",
+      "Bash(py:*)",
+      "Bash(where:*)",
+      "Bash(uv --version:*)",
+      "Bash(curl:*)",
+      "Bash(unzip:*)",
+      "Bash(TWEEGO_PATH=\"C:/Users/colin/AppData/Local/Temp/tweego/storyformats\" \"C:/Users/colin/AppData/Local/Temp/tweego/tweego.exe\" -o \"C:/Users/colin/Desktop/New Game/misaligned.html\" \"C:/Users/colin/Desktop/New Game/misaligned.twee\")",
+      "WebFetch(domain:www.getzipline.com)",
+      "Bash(uv venv:*)",
+      "Bash(PYTHON=\"/c/Users/colin/AppData/Roaming/uv/python/cpython-3.12.11-windows-x86_64-none/python.exe\":*)",
+      "Bash(\"$PYTHON\" -c \"import requests; import bs4; print\\(''requests and bs4 already available''\\)\")",
+      "Bash(PYTHON=\"/c/Users/colin/AppData/Local/Temp/pdf_extract_venv/Scripts/python.exe\":*)",
+      "Bash(\"$PYTHON\" -c \"import requests; import bs4; print\\(''OK''\\)\")"
+    ]
+  }
+}
